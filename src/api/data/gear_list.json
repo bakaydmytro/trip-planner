@@ -1,0 +1,402 @@
+[
+  {
+    "type": "Pack",
+    "name": "Osprey Exos Pro 55 Pack",
+    "link": "https://australianhiker.com.au/gear/osprey-exos-pro-55-pack/"
+  },
+  {
+    "type": "Pack liner",
+    "name": "Macpac Ultralight Pack Liner 70L",
+    "link": "https://australianhiker.com.au/gear/macpac-70-litre-ultralight-pack-liner/"
+  },
+  {
+    "type": "Pack liner",
+    "name": "Sea to Summit 13 Litre Ultra-Sil Dry Sack",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-13-litre-ultra-sil-dry-sack/"
+  },
+  {
+    "type": "Pack liner",
+    "name": "Sea to Summit Ultra-Sil Pack Cover 50-70Litre Pack Cover",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-ultra-sil-pack-cover-50-70litre-pack-cover/"
+  },
+  {
+    "type": "Shelter",
+    "name": "MSR Freelite 2 Person Tent",
+    "link": "https://australianhiker.com.au/gear/msr-freelite-2-ultralight-tent/"
+  },
+  {
+    "type": "Tent pegs",
+    "name": "MSR Groundhog Tent Stakes",
+    "link": "https://australianhiker.com.au/gear/msr-groundhog-tent-stakes/"
+  },
+  {
+    "type": "Hydration bladder",
+    "name": "Osprey Hydraulics 3 Litre Hydration Bladder",
+    "link": "https://australianhiker.com.au/gear/osprey-hydraulics-3-litre-hydration-bladder/"
+  },
+  {
+    "type": "Water bladder",
+    "name": "Platypus 2.0 Litre Collapsable Water Bottle",
+    "link": "https://australianhiker.com.au/gear/platypus-platy-2-0l-soft-water-bottle/"
+  },
+  {
+    "type": "Water filter",
+    "name": "Katadyn BeFree 600 ml Filter Bottle",
+    "link": "https://australianhiker.com.au/gear/katadyn-befree-0-6litre/"
+  },
+  {
+    "type": "Sleeping bag",
+    "name": "Sea to Summit Spark Pro -9 Sleeping Bag",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-spark-pro-9%e2%84%83-sleeping-bag-regular/"
+  },
+  {
+    "type": "Sleeping bag liner",
+    "name": "Sea to Summit Premium Silk and Cotton Travel Liner",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-silk-and-cotton-travel-sleeping-bag-liner/"
+  },
+  {
+    "type": "Pillow",
+    "name": "Sea to Summit 13 Litre Ultra-Sil Dry Sack",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-13-litre-ultra-sil-dry-sack/"
+  },
+  {
+    "type": "Sleeping mat",
+    "name": "Therm-a-rest NeoAir X-Therm NXT Sleeping Pad",
+    "link": "https://australianhiker.com.au/gear/therm-a-rest-neoair-xtherm-nxt-sleeping-pad/"
+  },
+  {
+    "type": "Stove",
+    "name": "Jetboil Zip Stove",
+    "link": "https://australianhiker.com.au/gear/jetboil-zip-cooking-system/"
+  },
+  {
+    "type": "Stove fuel",
+    "name": "MSR ISOPro Canister fuel 110 grams",
+    "link": "https://australianhiker.com.au/gear/msr-isopro-fuel-110-grams/"
+  },
+  {
+    "type": "Spoon",
+    "name": "GSI Essential Long Handled Spoon",
+    "link": "https://australianhiker.com.au/gear/gsi-essential-spoon-long/"
+  },
+  {
+    "type": "Mug",
+    "name": "Sea To Summit Cool Grip X-Mug",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-cool-grip-x-mug/"
+  },
+  {
+    "type": "Stove bag",
+    "name": "Osprey Ultralight Dry Sack 6L",
+    "link": "https://australianhiker.com.au/gear/osprey-ultralight-dry-sack-6l/"
+  },
+  {
+    "type": "Knife",
+    "name": "Deejo Tattoo Naked Topography Knife",
+    "link": "https://australianhiker.com.au/gear/deejo-tattoo-naked-topography-knife/"
+  },
+  {
+    "type": "Fire starter",
+    "name": "Light My Fire Swedish FireSteel BIO Scout 2-in-1",
+    "link": "https://australianhiker.com.au/gear/light-my-fire-swedish-firesteel-bio-scout-2-in-1/"
+  },
+  {
+    "type": "Food container",
+    "name": "Empty 500g Peanut Butter Jar",
+    "link": "https://australianhiker.com.au/gear/peanut-butter-jar/"
+  },
+  {
+    "type": "Footwear",
+    "name": "Altra Lone Peak 8 Men’s Trail Shoe",
+    "link": "https://australianhiker.com.au/gear/altra-lone-peak-8-mens-trail-running-shoes/"
+  },
+  {
+    "type": "Socks",
+    "name": "Smartwool Run Targeted Cushion Mid Crew Men’s Socks",
+    "link": "https://australianhiker.com.au/gear/smartwool-run-targeted-cushion-mid-crew-mens-socks/"
+  },
+  {
+    "type": "Gaiters",
+    "name": "Altra Trail Gaiters",
+    "link": "https://australianhiker.com.au/gear/altra-trail-gaiters/"
+  },
+  {
+    "type": "Underpants",
+    "name": "Exofficio Give-N-Go Sports Mesh 3″ Boxer Brief Men’s",
+    "link": "https://australianhiker.com.au/gear/exofficio-give-n-go-sports-mesh-3-boxer-brief-mens/"
+  },
+  {
+    "type": "Pants",
+    "name": "Kuhl Radikl Men’s Pants",
+    "link": "https://australianhiker.com.au/gear/kuhl-radikl-mens-pants/"
+  },
+  {
+    "type": "Pants",
+    "name": "Arcade belt",
+    "link": "https://australianhiker.com.au/gear/arcade-belts/"
+  },
+  {
+    "type": "Long johns",
+    "name": "Wilderness Wear Light Merino 170 Leggings",
+    "link": "https://australianhiker.com.au/gear/wilderness-wear-light-merino-170-mens-leggings/"
+  },
+  {
+    "type": "Shorts",
+    "name": "Men’s UA Sportstyle Tech Graphic Shorts",
+    "link": "https://amzn.to/3GMbFhh"
+  },
+  {
+    "type": "Lightweight long sleeved top",
+    "name": "Mens Cumulo 150 Long Sleeve Tee Top-Menta Green",
+    "link": "https://australianhiker.com.au/gear/wilderness-wear-cumulo-merino-long-sleeved-tee-top/"
+  },
+  {
+    "type": "Midweight long sleeved top",
+    "name": "Wilderness Wear MerinoFusion 190 Long Sleeved Zip Top",
+    "link": "https://australianhiker.com.au/gear/wilderness-wear-merinofusion-190-long-sleeved-zip-neck-top/"
+  },
+  {
+    "type": "Puffer jacket",
+    "name": "The North Face Men’s Terra Peak Jacket",
+    "link": "https://australianhiker.com.au/gear/the-north-face-mens-terra-peak-jacket/"
+  },
+  {
+    "type": "Rain jacket",
+    "name": "Marmot PreCip Nano Jacket",
+    "link": "https://australianhiker.com.au/gear/marmot-precip-nano-jacket/"
+  },
+  {
+    "type": "Rain pants",
+    "name": "Marmot PreCip Eco Men’s Pants",
+    "link": "https://australianhiker.com.au/gear/marmot-precip-eco-mens-rain-pants/"
+  },
+  {
+    "type": "Buff",
+    "name": "Buff Original",
+    "link": "https://australianhiker.com.au/gear/buff-original/"
+  },
+  {
+    "type": "Hat",
+    "name": "Sunday Afternoons Sun Guide Cap",
+    "link": "https://australianhiker.com.au/gear/sunday-afternoons-sun-guide-cap/"
+  },
+  {
+    "type": "Gloves",
+    "name": "Macpac Merino Glove Liners",
+    "link": "https://australianhiker.com.au/gear/macpac-merino-liner-gloves/"
+  },
+  {
+    "type": "Clothing pack",
+    "name": "Sea to Summit 13 Litre Ultra-Sil Dry Sack",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-13-litre-ultra-sil-dry-sack/"
+  },
+  {
+    "type": "Compass",
+    "name": "Suunto A-30 Compass",
+    "link": "https://australianhiker.com.au/gear/suunto-a-30-compass/"
+  },
+  {
+    "type": "Emergency beacon/GPS",
+    "name": "Garmin GPSMAP 66i Handheld Hiking GPS & Satellite Communicator",
+    "link": "https://australianhiker.com.au/gear/garmin-gpsmap-66i-handheld-hiking-gps-satellite-communicator/"
+  },
+  {
+    "type": "Sunglasses",
+    "name": "Liive The Edge Sunglasses",
+    "link": "https://australianhiker.com.au/gear/liive-the-edge-sunglasses/"
+  },
+  {
+    "type": "Trekking poles",
+    "name": "Black Diamond Distance Carbon FLZ Trekking Poles",
+    "link": "https://australianhiker.com.au/gear/black-diamond-distance-carbon-flz-trekking-poles/"
+  },
+  {
+    "type": "Head light",
+    "name": "Petzl Actik Core 600 Lumen Rechargeable Headlamp",
+    "link": "https://australianhiker.com.au/gear/petzl-actik-core-600-headlamp/"
+  },
+  {
+    "type": "Reading glasses",
+    "name": "REAVEE Tube Case Reading Glasses",
+    "link": "https://australianhiker.com.au/gear/reavee-tube-case-reading-glasses/"
+  },
+  {
+    "type": "Charging adaptor",
+    "name": "Cygnett PowerPlus 32W USB-C Wall Charger",
+    "link": "https://australianhiker.com.au/gear/cygnett-powerplus-32w-usb-c-wall-charger-review/"
+  },
+  {
+    "type": "Power bank",
+    "name": "Belkin BoostCharge USB-C Portable Charger 10000mAh-Power Bank",
+    "link": "https://australianhiker.com.au/gear/belkin-boostcharge-usb-c-portable-charger-10000-mah-power-bank/"
+  },
+  {
+    "type": "Wallet",
+    "name": "Scrubba Weightless Wallet",
+    "link": "https://australianhiker.com.au/gear/scrubba-weightless-wallet/"
+  },
+  {
+    "type": "Bits and pieces pack",
+    "name": "Sea to Summit Lightweight Dry Bag 1.5 litres",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-1-5-litre-lightweight-dry-bag/"
+  },
+  {
+    "type": "Camera",
+    "name": "Sony ZV1 Compact Camera",
+    "link": "https://australianhiker.com.au/gear/sony-zv-1-digital-camera/"
+  },
+  {
+    "type": "Memory cards",
+    "name": "SanDisk Extreme Pro 16GB Memory Cards",
+    "link": "https://amzn.to/3H8YB5R"
+  },
+  {
+    "type": "Phone case",
+    "name": "iPhone 15 Pro Battery Case 7000mAh",
+    "link": "https://australianhiker.com.au/wp-admin/post.php?post=47024&action=edit"
+  },
+  {
+    "type": "Seating",
+    "name": "Therm-a-rest Z Seat SOL Camping Seat",
+    "link": "https://australianhiker.com.au/gear/therm-a-rest-z-seat-sol-camping-seat/"
+  },
+  {
+    "type": "Toothpaste",
+    "name": "Lush Toothy Tabs",
+    "link": "https://australianhiker.com.au/gear/lush-toothy-tabs/"
+  },
+  {
+    "type": "Toilet trowel",
+    "name": "GSI Cathole Trowel",
+    "link": "https://australianhiker.com.au/gear/gsi-cathole-trowel/"
+  },
+  {
+    "type": "Towel",
+    "name": "Sea to Summit Airlite Towel",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-airlite-towel/"
+  },
+  {
+    "type": "Nail clippers",
+    "name": "Victorinox Nail Clipper",
+    "link": "https://amzn.to/495v5dO"
+  },
+  {
+    "type": "Essential Oil",
+    "name": "Tea Tree Oil",
+    "link": "https://amzn.to/3Kwv9qY"
+  },
+  {
+    "type": "Storage pack",
+    "name": "Sea to Summit First Aid Dry Sack 3 Litre",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-first-aid-dry-sack-3-litre/"
+  },
+  {
+    "type": "Splinter pick –",
+    "name": "AeroProbe Double-Ended Splinter Probe 11cm",
+    "link": "https://amzn.to/498Apxc"
+  },
+  {
+    "type": "Tweezers",
+    "name": "Swiss Rubis Sten Tweezer Slant Cheese",
+    "link": "https://amzn.to/3Va5lqT"
+  },
+  {
+    "type": "Compression bandage",
+    "name": "Elastoplast Hi-Stretch Support and Compression Bandage Calf 7.5cm x 4.5m",
+    "link": "https://amzn.to/4fxq9kl"
+  },
+  {
+    "type": "Triangular bandage",
+    "name": "AeroBand Cotton Calico Triangular Bandage 96cm x 96cm  x 137cm",
+    "link": "https://amzn.to/3Va5k6j"
+  },
+  {
+    "type": "Crepe bandage",
+    "name": "Elastoplast 10cm X 1.6m",
+    "link": "https://amzn.to/3V7cTL5"
+  },
+  {
+    "type": "Foot taping 1",
+    "name": "Leukoplast Fixomull Stretch Adhesive Fixation Roll – 5 cm x 10 m",
+    "link": "https://amzn.to/3CTNAWo"
+  },
+  {
+    "type": "Foot taping 2",
+    "name": "Elastoplast Rigid Strapping Tape -3.8cm x 15m",
+    "link": "https://amzn.to/3CAISgb"
+  },
+  {
+    "type": "Foot taping 3",
+    "name": "Elastoplast Rigid Strapping Tape – 2.5cm x 10m",
+    "link": "https://amzn.to/493ylq0"
+  },
+  {
+    "type": "Pack",
+    "name": "Osprey Talon 36 Litre Pack",
+    "link": "https://australianhiker.com.au/gear/osprey-talon-36-mens-pack/"
+  },
+  {
+    "type": "Tent pegs",
+    "name": "MSR Blizzard Sand Stake Tent Peg",
+    "link": "https://australianhiker.com.au/gear/msr-blizzard-sand-stake-tent-peg/"
+  },
+  {
+    "type": "Cold weather buff",
+    "name": "Buff Merino Wool",
+    "link": "https://australianhiker.com.au/gear/buff-merino-wool/"
+  },
+  {
+    "type": "Insect protection",
+    "name": "Sea to Summit Head Net",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-head-net/"
+  },
+  {
+    "type": "Gaiters",
+    "name": "Sea to Summit Quagmire Gaiters",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-quagmire-event-waterproof-gaiters/"
+  },
+  {
+    "type": "Gloves",
+    "name": "Patagonia Unisex Sun Gloves",
+    "link": "https://australianhiker.com.au/gear/patagonia-unisex-sun-gloves/"
+  },
+  {
+    "type": "Summertime hat",
+    "name": "Sunday Afternoons Ultra Adventure Hat",
+    "link": "https://australianhiker.com.au/gear/sunday-afternoons-ultra-adventure-hat/"
+  },
+  {
+    "type": "Lightweight pack",
+    "name": "Osprey Ultralight Stuff Pack",
+    "link": "https://australianhiker.com.au/gear/osprey-ultralight-stuff-pack/"
+  },
+  {
+    "type": "Sleeping bag liner",
+    "name": "Sea to Summit Reactor Extreme Sleeping Bag Liner",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-thermolite-reactor-extreme-liner/"
+  },
+  {
+    "type": "Power bank",
+    "name": "Belkin BoostCharge 26K 4-Port Power Bank",
+    "link": "https://australianhiker.com.au/gear/belkin-boostcharge-26k-4-port-power-bank/"
+  },
+  {
+    "type": "Tarp",
+    "name": "Sea to Summit Escapist Tarp",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-escapist-tarp-medium/"
+  },
+  {
+    "type": "Pillow",
+    "name": "Sea to Summit Aeros Pillow Down Deluxe",
+    "link": "https://australianhiker.com.au/gear/sea-to-summit-aeros-pillow-down-deluxe/"
+  },
+  {
+    "type": "Stove set",
+    "name": "Jetboil Minimo",
+    "link": "https://australianhiker.com.au/gear/jetboil-minimo-cooking-system/"
+  },
+  {
+    "type": "Headlamp",
+    "name": "Petzl Swift RL",
+    "link": "https://australianhiker.com.au/gear/petzl-swift-rl-headlamp/"
+  }
+]

@@ -1,0 +1,30 @@
+services:
+  api:
+    build: ./src/api
+    container_name: trip_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src/api:/app
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    restart: always
+
+  ui:
+    build: ./src/ui
+    container_name: trip_ui
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./src/ui:/app
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      # Вказуємо фронтенду URL API всередині Docker мережі
+      REACT_APP_API_URL: http://api:8000
+    restart: always

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "PR-PNPE 1: RUTA DE FRASSINELLI",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-frassinelli.html",
+    "length": "15,1 Km. (solo ida); 30,2 Km. (ida y vuelta)",
+    "altitude_difference": "971 m. (en ascenso o descenso, según el sentido del recorrido)",
+    "duration": "3 h. 45 min. ascenso + 3 h. 15 min. descenso. (7 h. recorrido completo).",
+    "difficulty": "Baja (solo ida). Media (ida y vuelta)"
+  },
+  {
+    "name": "PR-PNPE 1: RUTA DE FRASSINELLI",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-frassinelli.html",
+    "length": "15,1 Km. (solo ida); 30,2 Km. (ida y vuelta)",
+    "altitude_difference": "971 m. (en ascenso o descenso, según el sentido del recorrido)",
+    "duration": "3 h. 45 min. ascenso + 3 h. 15 min. descenso. (7 h. recorrido completo).",
+    "difficulty": "Baja (solo ida). Media (ida y vuelta)"
+  },
+  {
+    "name": "PR-PNPE 2: LAGOS DE COVADONGA",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-lagos-covadonga.html",
+    "length": "5 Km. (recorrido largo); 3 Km. (recorrido corto)",
+    "altitude_difference": "50 m. (de ascenso y descenso)",
+    "duration": "2,5 h. (recorrido largo); 1 h. (recorrido corto). Añadir 1 h. más si se incluye el Centro de Visitantes Pedro Pidal y la maqueta de los Picos de Europa.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 3: RUTA DEL CARES",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-cares.html",
+    "length": "21 Km. (Trayecto Posada de Valdeón - Poncebos)",
+    "altitude_difference": "899 m. de descenso y 160 m. de ascenso",
+    "duration": "3 h. 20 min. 5 h 30 min. (Trayecto Posada de Valdeón - Poncebos)",
+    "difficulty": "Media. Trazado sencillo aunque ruta larga, especialmente para senderistas poco preparados"
+  },
+  {
+    "name": "PR-PNPE 4: VEGA DE ARIO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-vega-ario.html",
+    "length": "7'6 Km. (solo ida) / 15,2 Km. (ida y vuelta)",
+    "altitude_difference": "610 m (ascenso y descenso para el recorrido completo)",
+    "duration": "3 h. 30 min. (ida, partiendo de Buferrera) / 6 h. 30 min. (ida y vuelta)",
+    "difficulty": "Ruta relativamente dura si se hace en una sola jornada la ida y la vuelta."
+  },
+  {
+    "name": "PR-PNPE 5: BUFERRERA - ORDIALES",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-buferrera-ordiales.html",
+    "length": "7,7 Km. (ida) / 15,4 Km. (ida y vuelta)",
+    "altitude_difference": "641 m (de ascenso a la ida, y de descenso a la vuelta)",
+    "duration": "2 h. 50 min. (ida) / 5 h. 40 min. (ida y vuelta)",
+    "difficulty": "Media. Ruta relativamente dura si se hace en una sola jornada la ida y la vuelta"
+  },
+  {
+    "name": "PR-PNPE 6: VEGA DE ORANDI",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-vega-orandi.html",
+    "length": "4'3 Km. (recorrido Moferos - Covadonga)",
+    "altitude_difference": "140 m. de subida / 430 m. de bajada",
+    "duration": "2 h 35 min. (recorrido Moferos - Covadonga)",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 7: LA JOCICA - BEZA",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-jocica-beza.html",
+    "length": "13,5 Km. (Tramo Collado de Angón - Carombo - Portilla de Beza) / 22,8 Km. (Circuito completo Angón - Carombo - Beza - Angón)",
+    "altitude_difference": "64 m. de descenso y 573 m. de subida (Tramo Collado de Angón - La Jocica - Carombo - Portilla de Beza) / Se añaden 509 de descenso en el circuito completo",
+    "duration": "3 h. (Tramo Collado de Angón - Carombo) / 5 h 15 min. (Tramo Collado de Angón- Carombo - Portilla de Beza) / 8 h. 45 min. (Completando el regreso por el GR-201, ó Senda del Arcediano)",
+    "difficulty": "Baja, Media o Alta, en función del tramo que se recorra. El circuito completo regresando por la Senda del Arcediano es largo (8 h. 30 min.) y requiere buena preparación física"
+  },
+  {
+    "name": "PR-PNPE 8: DEMUÉS - LOS LAGOS",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-demues-lagos.html",
+    "length": "10,1 Km. (recorrido Demués - Los Lagos) / 20,2 Km. (ida y vuelta)",
+    "altitude_difference": "698 m. de subida (recorrido Demués - Los Lagos) / 698 m. de bajada recorrido inverso",
+    "duration": "3 h 20 min. (sentido ascendente) / 3 h. (sentido descendente) / 6 h. 20 min. (ida y vuelta)",
+    "difficulty": "Baja. Dificultad media si se hace el recorrido completo ida y vuelta"
+  },
+  {
+    "name": "PR-PNPE 9: SOTO - VEGABAÑO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-soto-vegabano.html",
+    "length": "9,8 Km. (recorrido circular)",
+    "altitude_difference": "391 m. de subida y de bajada",
+    "duration": "3 h 15 min.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 10: PUEBLOS DE SAJAMBRE",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-pueblos-sajambre.html",
+    "length": "10,2 Km. (recorrido circular)",
+    "altitude_difference": "405 m., tanto de subida como de bajada",
+    "duration": "3 h 30 min.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 11: PANDERRUEDAS-POSADA DE VALDEÓN",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-panderruedas-posada-valdeon.html",
+    "length": "13,5 Km. (recorrido lineal)",
+    "altitude_difference": "511 m. de descenso",
+    "duration": "4 h.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 12: VEGA DE LLOS",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-vega-llos.html",
+    "length": "13,5 Km. (circuito completo)",
+    "altitude_difference": "511 m. de descenso",
+    "duration": "4 h.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 14: MONTÓ (VALLE DE PRADA)",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-monto.html",
+    "length": "11,6 Km. (ida y vuelta)",
+    "altitude_difference": "610 m.",
+    "duration": "4 h. 45 min. (ida y vuelta)",
+    "difficulty": "Media"
+  },
+  {
+    "name": "PR-PNPE 15: SENDA DEL MERCADILLO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/senda-mercadillo.html",
+    "length": "13,2 Km. (recorrido de ida) / 26,4 Km. (ida y vuelta)",
+    "altitude_difference": "831 m. de ascenso y 692 m. de descenso",
+    "duration": "4 h. 30 min. (solo ida) / 9 h. ida y vuelta",
+    "difficulty": "Media, ruta larga y con fuerte desnivel"
+  },
+  {
+    "name": "PR-PNPE 17: ENTORNO DE TRESVISO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-entorno-tresviso.html",
+    "length": "3 Km. (circular)",
+    "altitude_difference": "160 m (bajada y subida)",
+    "duration": "1 h. 30 min.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 20: MONTE CAMBA (TIELVE-SOTRES)",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-monte-camba.html",
+    "length": "14,1 Km. el circuito completo Tielve - Sotres - Tielve",
+    "altitude_difference": "530 m. de subida y de bajada",
+    "duration": "4 h. 30 min. (recorrido completo)",
+    "difficulty": "Media"
+  },
+  {
+    "name": "PR-PNPE 21: VEGA DE URRIELLU",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-vega-urriellu.html",
+    "length": "12 Km. (sólo recorrido de ida entre Sotres y Urriellu) / 24 Km. el recorrido completo",
+    "altitude_difference": "1.070 m. de subida sentido Sotres - Urriellu. / 1.070 m. de bajada en sentido contrario",
+    "duration": "4 h. subida / 8 h. ida y vuelta",
+    "difficulty": "Media (gran desnivel y recorrido largo) / Dificultad Alta en invierno"
+  },
+  {
+    "name": "PR-PNPE 22: PEÑA OVIEDO (EL CABLE-MOGROVEJO)",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-pena-oviedo.html",
+    "length": "14,6 Km. (trayecto Estación del teleférico en El Cable - Mogrovejo). (5,8 Km. desde la Fuente de los Asturianos hasta Mogrovejo)",
+    "altitude_difference": "1.192 m. en descenso (El Cable - Mogrovejo). / 758 m. (Fuente de los Asturianos - Mogrovejo)",
+    "duration": "4 h. 15 min. (El Cable - Mogrovejo) / 2 h. 10 min. (Fuente de los Asturianos - Mogrovejo)",
+    "difficulty": "Baja (en sentido descendente) / Media (en sentido ascendente)"
+  },
+  {
+    "name": "PR-PNPE 23: HORCADOS ROJOS",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-horcados-rojos.html",
+    "length": "11,4 Km. (ida y vuelta)",
+    "altitude_difference": "Media, toda la ruta discurre por terreno de alta montaña. Desnivel elevado",
+    "duration": "4 h. 25 min. (ida y vuelta)",
+    "difficulty": null
+  },
+  {
+    "name": "PR-PNPE 24: PUERTOS DE ÁLIVA",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-puertos-aliva.html",
+    "length": "14,5 Km. (tramo El Cable - Fuente De, recorrido de descenso)",
+    "altitude_difference": "974 m. (todos en descenso)",
+    "duration": "4 h. 15 min. (tramo El Cable - Fuente De)",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 25: VEGA DE LIORDES",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-vega-liordes.html",
+    "length": "11 Km.",
+    "altitude_difference": "970 m. de subida y de bajada",
+    "duration": "5 h. 30 min.",
+    "difficulty": "Media - Alta. Ruta larga y de gran desnivel"
+  },
+  {
+    "name": "PR-PNPE 26: HAYEDO DE LAS ILCES",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-hayedo-ilces.html",
+    "length": "10,4 Km. circuito completo.",
+    "altitude_difference": "400 m. de subida y de bajada.",
+    "duration": "4 h. 30 min.",
+    "difficulty": "Media"
+  },
+  {
+    "name": "PR-PNPE 27: BREZ-CANAL DE ARREDONDAS",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-brez-canal-arreondas.html",
+    "length": "5,4 Km. (circuito completo)",
+    "altitude_difference": "270 m. (subida y bajada)",
+    "duration": "2 h.",
+    "difficulty": "Baja"
+  },
+  {
+    "name": "PR-PNPE 28: MACIZO DE ÁNDARA",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-macizo-andara.html",
+    "length": "25 Km. (circuito con inicio y final en Bejes)",
+    "altitude_difference": "1.110 m. de subida y bajada",
+    "duration": "7 h. 35 min. (circuito completo Bejes - Ándara - Hoyo del Tejo - Bejes) / 4 h. 30 min. (trayecto Bejes - Ándara - Hoyo del Tejo)",
+    "difficulty": "Media. Ruta larga y con fuerte desnivel"
+  },
+  {
+    "name": "PR-PNPE 30: URDÓN-TRESVISO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/urdon-tresviso.html",
+    "length": "5,8 Km. (trayecto Urdón - Tresviso) / 11,6 Km. (ida y vuelta)",
+    "altitude_difference": "825 m. de subida / (+ 825 m. de bajada en el regreso)",
+    "duration": "2 h. 45 min (trayecto Urdón - Tresviso) / 5 h. 15 min. (ida y vuelta)",
+    "difficulty": "Media. Gran desnivel. Camino que discurre en parte por un precipicio sin protección lateral"
+  },
+  {
+    "name": "GR-PNPE 201: SENDA DEL ARCEDIANO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/senda-arcediano.html",
+    "length": "11 Km. (Pontón - Soto de Sajambre) / 27,5 Km. (Pontón - Amieva)",
+    "altitude_difference": "776 m. de subida acumulada + 1.470 m. de bajada",
+    "duration": "3 h. 55 min. (Pontón - Soto de Sajambre) / 9 h. 10 min. (ruta completa, desde puerto del Pontón hasta Amieva)",
+    "difficulty": "Media. Recorrido muy largo para hacerlo en una sola jornada. Se recomienda hacer la ruta en dos etapas Pontón - Soto y Soto - Amieva"
+  },
+  {
+    "name": "GR-PNPE 201: SENDA DEL ARCEDIANO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/senda-arcediano.html",
+    "length": "11 Km. (Pontón - Soto de Sajambre) / 27,5 Km. (Pontón - Amieva)",
+    "altitude_difference": "776 m. de subida acumulada + 1.470 m. de bajada",
+    "duration": "3 h. 55 min. (Pontón - Soto de Sajambre) / 9 h. 10 min. (ruta completa, desde puerto del Pontón hasta Amieva)",
+    "difficulty": "Media. Recorrido muy largo para hacerlo en una sola jornada. Se recomienda hacer la ruta en dos etapas Pontón - Soto y Soto - Amieva"
+  },
+  {
+    "name": "GR-PNPE 202: RUTA DE LA RECONQUISTA",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-reconquista.html",
+    "length": "35,9 Km.",
+    "altitude_difference": "Alta. Ruta muy larga, que requiere ser realizada al menos en tres etapas. Desnivel muy elevado",
+    "duration": "9 h. 40 min.",
+    "difficulty": null
+  },
+  {
+    "name": "PR-PNPE 16: COLLADO JERMOSO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-collado-jermoso.html",
+    "length": "4,1 Km. (solo ida)",
+    "altitude_difference": "1.214 m. de subida",
+    "duration": "4 h. (solo ida)",
+    "difficulty": "¡ATENCIÓN! DIFICULTAD ALTA . Ruta de alta montaña con gran desnivel. Recorrido de extrema dureza."
+  },
+  {
+    "name": "PR-PNPE 16: COLLADO JERMOSO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-collado-jermoso.html",
+    "length": "4,1 Km. (solo ida)",
+    "altitude_difference": "1.214 m. de subida",
+    "duration": "4 h. (solo ida)",
+    "difficulty": "¡ATENCIÓN! DIFICULTAD ALTA . Ruta de alta montaña con gran desnivel. Recorrido de extrema dureza."
+  },
+  {
+    "name": "PR-PNPE 18: JOU DE LOS CABRONES",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-jou-cabrones.html",
+    "length": "8,5 Km. (solo ida) / 17 Km. (ida y vuelta)",
+    "altitude_difference": "1.780 m. subida (solo ida) + 1.780 m. bajada (ida y vuelta)",
+    "duration": "5 h. 45 min. (tramo Poncebos - Jou de los Cabrones)",
+    "difficulty": "Muy Alta. Gran desnivel, recorrido de enorme dureza con tránsito por zonas de alta montaña de cierta dificultad."
+  },
+  {
+    "name": "PR-PNPE 19: CANAL DE CAMBURERO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-canal-camburero.html",
+    "length": "8,3 Km. (Poncebos - Vega Urriellu) / 16,6 Km. (ida y vuelta)",
+    "altitude_difference": "1.700 m. ascenso Poncebos - Camburero / 1.700 m. descenso en sentido inverso",
+    "duration": "5 h. 30 min. (Poncebos - Camburero) / 10 h. 30 min. (ida y vuelta)",
+    "difficulty": "Muy Alta. Gran desnivel, recorrido de enorme dureza con tránsito por zonas de alta montaña de cierta dificultad"
+  },
+  {
+    "name": "PR-PNPE 29: PASÁ DE PICAYO",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/ruta-pasa-picayo.html",
+    "length": "6,7 Km. (trayecto San Esteban - Tresviso) / 13,4 Km. (ida y vuelta)",
+    "altitude_difference": null,
+    "duration": "3 h. 20 min. / 6 h. 40 min. (ida y vuelta)",
+    "difficulty": "ALTA. Tramos expuestos y peligrosos"
+  },
+  {
+    "name": "Rutas de senderismo con guía",
+    "link": "https://www.miteco.gob.es/en/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/rutas-guiadas.html",
+    "length": null,
+    "altitude_difference": null,
+    "duration": null,
+    "difficulty": null
+  }
+]
